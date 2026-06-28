@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flood Prediction System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='home.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        Floods Prediction
+
+    </div>
+
+    <ul>
+
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+
+        <li><a href="{{ url_for('index') }}">Predict Floods</a></li>
+
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <div class="hero-content">
+
+            <h1>Flood Prediction System</h1>
+
+            <p>
+
+                Flood prediction is an intelligent machine learning application
+                that analyzes cloud cover, annual rainfall, and seasonal rainfall
+                patterns to estimate the possibility of flooding. Early flood
+                prediction enables timely disaster preparedness, supports emergency
+                planning, protects lives and property, and helps authorities take
+                preventive measures before extreme weather conditions occur.
+
+            </p>
+
+            <a href="{{ url_for('index') }}">
+
+                <button>
+
+                    Predict Floods
+
+                </button>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+
+</html>

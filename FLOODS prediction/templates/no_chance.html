@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>No Flood</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='result.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+Floods Prediction
+
+</div>
+
+<ul>
+
+<li><a href="{{ url_for('home') }}">Home</a></li>
+
+<li><a href="{{ url_for('index') }}">Predict Floods</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="overlay">
+
+<div class="result-card">
+
+<div class="image-box">
+
+<img src="{{ url_for('static', filename='safe.jpg') }}">
+
+</div>
+
+<div class="content-box">
+
+<h1 class="safe">
+
+✅ No Flood Expected
+
+</h1>
+
+<h2>Weather Conditions are Safe</h2>
+
+<p>
+
+Based on the entered weather conditions,
+our Machine Learning model predicts a
+very low probability of flooding.
+
+Continue monitoring weather updates and
+stay prepared during the rainy season.
+
+</p>
+
+<a href="{{ url_for('index') }}">
+
+<button>
+
+Predict Again
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<p id="time"></p>
+<script>
+
+document.getElementById("time").innerHTML=
+
+new Date().toLocaleString();
+
+</script>
+</body>
+
+</html>

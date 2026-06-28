@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flood Prediction</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='index.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+Floods Prediction
+
+</div>
+
+<ul>
+
+<li><a href="{{ url_for('home') }}">Home</a></li>
+
+<li><a href="{{ url_for('index') }}">Predict Floods</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="overlay">
+
+<div class="prediction-card">
+
+<h1>Flood Prediction</h1>
+
+<p>
+
+Enter the weather parameters below to predict
+the possibility of flooding.
+
+</p>
+
+<form action="{{ url_for('predict') }}" method="POST">
+
+<input
+type="number"
+step="any"
+name="cloud"
+placeholder="☁ Cloud Cover (%)"
+required>
+
+<input
+type="number"
+step="any"
+name="annual"
+placeholder="🌧 Annual Rainfall (mm)"
+required>
+
+<input
+type="number"
+step="any"
+name="janfeb"
+placeholder="🌦 Jan-Feb Rainfall (mm)"
+required>
+
+<input
+type="number"
+step="any"
+name="marmay"
+placeholder="🌦 Mar-May Rainfall (mm)"
+required>
+
+<input
+type="number"
+step="any"
+name="junsep"
+placeholder="🌊 Jun-Sep Rainfall (mm)"
+required>
+
+<button type="submit">
+
+Predict Flood
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+<script>
+
+document.querySelector("form").addEventListener("submit",function(){
+
+document.getElementById("loader").style.display="flex";
+
+});
+
+</script>
+<div id="loader">
+
+<div class="spinner"></div>
+
+<p>Predicting...</p>
+
+</div>
+
+</body>
+
+</html>
